@@ -23,7 +23,7 @@ INDUSTRY_FEEDS = [
     ("SDX Central", "https://www.sdxcentral.com/sdx-en/rss/"),
     ("Silicon Angle", "https://siliconangle.com/feed/"),
     ("Helpnet Security", "https://www.helpnetsecurity.com/feed/"),
-    ("CSO Online", "https://www.csoonline.com/feed/)
+    ("CSO Online", "https://www.csoonline.com/feed/")
 ]
 
 MA_QUERY = '(cybersecurity OR networking) AND (acquisition OR merger OR acquires OR acquired) when:14d'
