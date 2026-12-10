@@ -14,7 +14,7 @@ PARTNERS = [
 
 INDUSTRY_FEEDS = [
     ("The Hacker News", "https://feeds.feedburner.com/TheHackersNews"),
-    ("BleepingComputer", "https://www.bleepingcomputer.com/feed/"),
+    ("Bleeping Computer", "https://www.bleepingcomputer.com/feed/"),
     ("Dark Reading", "https://www.darkreading.com/rss.xml"),
     ("Network World", "https://www.networkworld.com/feed/"),
     ("CRN Security", "https://www.crn.com/news/security/rss.xml"),
