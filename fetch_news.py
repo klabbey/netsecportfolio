@@ -17,6 +17,13 @@ INDUSTRY_FEEDS = [
     ("BleepingComputer", "https://www.bleepingcomputer.com/feed/"),
     ("Dark Reading", "https://www.darkreading.com/rss.xml"),
     ("Network World", "https://www.networkworld.com/feed/"),
+    ("CRN Security", "https://www.crn.com/news/security/rss.xml"),
+    ("CRN Networking", "https://www.crn.com/news/networking/rss.xml"),
+    ("Security Week", "https://www.securityweek.com/feed/"),
+    ("SDX Central", "https://www.sdxcentral.com/sdx-en/rss/"),
+    ("Silicon Angle", "https://siliconangle.com/feed/"),
+    ("Helpnet Security", "https://www.helpnetsecurity.com/feed/"),
+    ("CSO Online", "https://www.csoonline.com/feed/)
 ]
 
 MA_QUERY = '(cybersecurity OR networking) AND (acquisition OR merger OR acquires OR acquired) when:14d'
