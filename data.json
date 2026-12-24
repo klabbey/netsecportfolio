@@ -1,94 +1,94 @@
 {
-  "updated_at": "23 Dec 2026, 12:58 PM IST",
+  "updated_at": "24 Dec 2026, 01:05 PM IST",
   "industry": [
     {
-      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-      "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-      "date": "Tue, 22 Dec 2026",
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "date": "Thu, 24 Dec 2026",
       "source": "The Hacker News"
     },
     {
-      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-      "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-      "date": "Tue, 22 Dec 2026",
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "date": "Thu, 24 Dec 2026",
       "source": "The Hacker News"
     },
     {
-      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-      "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-      "date": "Tue, 22 Dec 2026",
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "date": "Thu, 24 Dec 2026",
       "source": "The Hacker News"
     },
     {
-      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-      "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-      "date": "Tue, 22 Dec 2026",
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "date": "Wed, 23 Dec 2026",
       "source": "Bleeping Computer"
     },
     {
-      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-      "date": "Tue, 22 Dec 2026",
+      "title": "Australian agencies pause online services over holidays to thwart hackers",
+      "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "date": "Wed, 23 Dec 2026",
       "source": "Bleeping Computer"
     },
     {
-      "title": "German police investigate teen behind AI-built Prime Market drug platform",
-      "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-      "date": "Tue, 22 Dec 2026",
+      "title": "W3C resets all account passwords after hackers breach its systems",
+      "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "date": "Wed, 23 Dec 2026",
       "source": "Bleeping Computer"
     },
     {
-      "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
-      "date": "Tue, 22 Dec 2026",
+      "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+      "date": "Wed, 23 Dec 2026",
       "source": "Dark Reading"
     },
     {
-      "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
-      "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
-      "date": "Tue, 22 Dec 2026",
+      "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+      "link": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+      "date": "Wed, 23 Dec 2026",
       "source": "Dark Reading"
     },
     {
-      "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
-      "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
-      "date": "Mon, 21 Dec 2026",
+      "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+      "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+      "date": "",
       "source": "Dark Reading"
     },
     {
-      "title": "Linux 7.4 boosts TCP performance and advances network hardware offload",
-      "link": "https://www.networkworld.com/article/4262743/linux-7-4-boosts-tcp-performance-and-advances-network-hardware-offload.html",
-      "date": "Mon, 21 Dec 2026",
+      "title": "The post-quantum readiness race is on",
+      "link": "https://www.networkworld.com/article/4265035/the-post-quantum-readiness-race-is-on.html",
+      "date": "Wed, 23 Dec 2026",
       "source": "Network World"
     },
     {
-      "title": "Conflicting network data threatens NetSecOps success",
-      "link": "https://www.networkworld.com/article/4261983/conflicting-network-data-threatens-netsecops-success.html",
-      "date": "Mon, 21 Dec 2026",
+      "title": "How to determine post-quantum readiness",
+      "link": "https://www.networkworld.com/article/4265031/how-to-determine-post-quantum-readiness.html",
+      "date": "Wed, 23 Dec 2026",
       "source": "Network World"
     },
     {
-      "title": "Security testing tripped Azure during mid-December Microsoft outages",
-      "link": "https://www.networkworld.com/article/4263820/security-testing-tripped-azure-during-mid-december-microsoft-outages-2.html",
-      "date": "Mon, 21 Dec 2026",
+      "title": "5 architectural priorities for a modern defense posture",
+      "link": "https://www.networkworld.com/article/4265026/5-architectural-priorities-for-a-modern-defense-posture.html",
+      "date": "Wed, 23 Dec 2026",
       "source": "Network World"
+    },
+    {
+      "title": "Infoblox CEO: AI-Powered Attacks Will Make Traditional Cyber Defenses ‘Less And Less Effective’",
+      "link": "https://www.crn.com/news/security/2026/infoblox-ceo-ai-powered-attacks-will-make-traditional-cyber-defenses-less-and-less-effective",
+      "date": "Wed, 23 Dec 2026",
+      "source": "CRN Security"
+    },
+    {
+      "title": "Vobis ARC Brings Anthropic Claude To Security Operations With New Offering: CEO",
+      "link": "https://www.crn.com/news/security/2026/vobis-arc-brings-anthropic-claude-to-security-operations-with-new-offering-ceo",
+      "date": "Wed, 23 Dec 2026",
+      "source": "CRN Security"
     },
     {
       "title": "SailPoint CEO On Massive Cyberattack, AI Agent Risk For Companies In 2027",
       "link": "https://www.crn.com/news/security/2026/sailpoint-ceo-on-massive-cyberattack-ai-agent-risk-for-companies-in-2027",
       "date": "Tue, 22 Dec 2026",
-      "source": "CRN Security"
-    },
-    {
-      "title": "As AI-Powered Attacks Surge, ‘Security Debt Has Come Due’: Experts",
-      "link": "https://www.crn.com/news/security/2026/as-ai-powered-attacks-surge-security-debt-has-come-due-experts",
-      "date": "Tue, 22 Dec 2026",
-      "source": "CRN Security"
-    },
-    {
-      "title": "Data Security Provider Cyera Raises $1B In Third Funding Round In 2026, Raising Valuation To $20B",
-      "link": "https://www.crn.com/news/security/2026/data-security-provider-cyera-raises-1b-in-third-2026-funding-round-raising-valuation-to-20b",
-      "date": "Mon, 21 Dec 2026",
       "source": "CRN Security"
     },
     {
@@ -110,22 +110,34 @@
       "source": "CRN Networking"
     },
     {
-      "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
-      "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+      "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+      "date": "Thu, 24 Dec 2026",
+      "source": "Security Week"
+    },
+    {
+      "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+      "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
       "date": "Wed, 23 Dec 2026",
       "source": "Security Week"
     },
     {
-      "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
-      "link": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
-      "date": "Tue, 22 Dec 2026",
+      "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+      "link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+      "date": "Wed, 23 Dec 2026",
       "source": "Security Week"
     },
     {
-      "title": "Game Over: Continue?",
-      "link": "https://www.securityweek.com/game-over-continue/",
-      "date": "Tue, 22 Dec 2026",
-      "source": "Security Week"
+      "title": "Palo Alto Networks’ 2026 acquisition frenzy hits double digits",
+      "link": "https://www.sdxcentral.com/news/palo-alto-networks-2026-acquisition-frenzy-hits-double-digits/",
+      "date": "Wed, 23 Dec 2026",
+      "source": "SDX Central"
+    },
+    {
+      "title": "C-suite sit down: Verizon CTO Yago Tenorio",
+      "link": "https://www.sdxcentral.com/analysis/c-suite-sitdown-verizon-cto-yago-tenorio/",
+      "date": "Wed, 23 Dec 2026",
+      "source": "SDX Central"
     },
     {
       "title": "Is Cisco – or anyone – still looking at an Extreme Networks acquisition?",
@@ -134,69 +146,57 @@
       "source": "SDX Central"
     },
     {
-      "title": "Ericsson touts vague plans to expand data center-focused cloud and AI operations",
-      "link": "https://www.sdxcentral.com/news/ericsson-touts-vague-plans-to-expand-data-center-focused-cloud-and-ai-operations/",
-      "date": "Tue, 22 Dec 2026",
-      "source": "SDX Central"
-    },
-    {
-      "title": "Unpacking the chip packaging problem",
-      "link": "https://www.sdxcentral.com/analysis/unpacking-the-chip-packaging-problem/",
-      "date": "Tue, 22 Dec 2026",
-      "source": "SDX Central"
-    },
-    {
-      "title": "The geography of risk: How geospatial intelligence informs AI infrastructure investment",
-      "link": "https://siliconangle.com/2026/12/22/geography-risk-geospatial-intelligence-informs-ai-infrastructure-investment-aifactoriesdatacenters/",
-      "date": "Wed, 23 Dec 2026",
+      "title": "SpaceX admits to throttling Ukraine’s access to Starlink over unauthorized drone attacks",
+      "link": "https://siliconangle.com/2026/12/23/spacex-admits-to-throttling-ukraines-access-to-starlink-over-unauthorized-drone-attacks/",
+      "date": "Thu, 24 Dec 2026",
       "source": "Silicon Angle"
     },
     {
-      "title": "OpenAI makes safety cases mandatory for all frontier AI research projects",
-      "link": "https://siliconangle.com/2026/12/22/openai-makes-safety-cases-mandatory-for-all-frontier-ai-research-projects/",
-      "date": "Wed, 23 Dec 2026",
+      "title": "US and China agree to 6-month truce, but prospect of new trade war lingers",
+      "link": "https://siliconangle.com/2026/12/23/us-and-china-agree-to-a-6-month-truce-but-the-prospect-of-a-new-trade-war-lingers/",
+      "date": "Thu, 24 Dec 2026",
       "source": "Silicon Angle"
     },
     {
-      "title": "Google reportedly testing new advertising features in AI search results",
-      "link": "https://siliconangle.com/2026/12/22/google-reportedly-testing-new-advertising-features-in-ai-search-results/",
-      "date": "Wed, 23 Dec 2026",
+      "title": "Palo Alto Networks to buy cybersecurity testing startup Terra for reported $550M",
+      "link": "https://siliconangle.com/2026/12/23/palo-alto-networks-to-buy-cybersecurity-testing-startup-terra-for-reported-550m/",
+      "date": "Thu, 24 Dec 2026",
       "source": "Silicon Angle"
     },
     {
-      "title": "Someone pasted confidential data into a chatbot? Here’s what to ask first",
-      "link": "https://www.helpnetsecurity.com/2026/12/23/chris-newton-smith-io-unapproved-ai-tools/",
-      "date": "Wed, 23 Dec 2026",
+      "title": "Cybercriminals find new ways to weaponize AI in Android malware",
+      "link": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
+      "date": "Thu, 24 Dec 2026",
       "source": "Helpnet Security"
     },
     {
-      "title": "GHOSTS: Free user simulation framework for cyber training and exercise",
-      "link": "https://www.helpnetsecurity.com/2026/12/23/ghosts-free-npc-framework/",
-      "date": "Wed, 23 Dec 2026",
+      "title": "Healthcare has the worst record on identity recovery testing",
+      "link": "https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/",
+      "date": "Thu, 24 Dec 2026",
       "source": "Helpnet Security"
     },
     {
-      "title": "A 90-day plan for securing enterprise AI",
-      "link": "https://www.helpnetsecurity.com/2026/12/23/securing-enterprise-ai-video/",
-      "date": "Wed, 23 Dec 2026",
+      "title": "Mobile phishing on employee devices is up 380%",
+      "link": "https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices/",
+      "date": "Thu, 24 Dec 2026",
       "source": "Helpnet Security"
     },
     {
-      "title": "Your AI coding agent’s next skill could be a malware delivery system",
-      "link": "https://www.csoonline.com/article/4264682/your-ai-coding-agents-next-skill-could-be-a-malware-delivery-system.html",
+      "title": "Anthropic’s AI agents may be able to evade detection while sabotaging internal systems",
+      "link": "https://www.csoonline.com/article/4265151/anthropics-ai-agents-may-be-able-to-evade-detection-while-sabotaging-internal-systems-2.html",
+      "date": "Thu, 24 Dec 2026",
+      "source": "CSO Online"
+    },
+    {
+      "title": "How to fight AI with AI",
+      "link": "https://www.csoonline.com/article/4265016/how-to-fight-ai-with-ai.html",
       "date": "Wed, 23 Dec 2026",
       "source": "CSO Online"
     },
     {
-      "title": "Ivanti takes ITSM cloud service offline, urges customers to rotate credentials",
-      "link": "https://www.csoonline.com/article/4264675/ivanti-takes-itsm-cloud-service-offline-urges-customers-to-rotate-credentials.html",
+      "title": "Village Roadshow fortifies entertainment empire with AI-powered cybersecurity",
+      "link": "https://www.csoonline.com/article/4265011/village-roadshow-fortifies-entertainment-empire-with-ai-powered-cybersecurity.html",
       "date": "Wed, 23 Dec 2026",
-      "source": "CSO Online"
-    },
-    {
-      "title": "Shai-Hulud-like worm targeting AI agents via GitHub",
-      "link": "https://www.csoonline.com/article/4264509/shai-hulud-like-worm-targeting-ai-agents-via-github.html",
-      "date": "Tue, 22 Dec 2026",
       "source": "CSO Online"
     }
   ],
@@ -206,24 +206,6 @@
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tR041U0QzZkM1Slg4bVRKU29QYXFzREdNbkh3eTVwWm1QWFpGN1ZFb2FlUDl5MEpaYVZGSXUzb1Q2cnBZY3hWZ3RGajhqcXVIWThuS0M3eEw0Y3NhYzJWQXVhNkp4MjA?oc=5",
       "date": "Thu, 10 Dec 2026",
       "source": "CTech"
-    },
-    {
-      "title": "Behind Palo Alto Networks’ Clutch Acquisition for Shadow AI - Cyber Magazine",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNnVnRFl6dzZPNWFmVUhFV1ZWdnJJM3JldkNCUl95Q3Y1RnE1SHVFRGxCZHJXaFlxR1lucXpZM1RvcE41bGUxTFVCcGx6bnQ0blRJNG4xdl9lNHlSTHBKM2duR1NMbGhJVWtsaXlWN09vd2Jsc2NGNjdEUXlad0Vad0E4YjdCSlU2cTJoVjByc0FOSVk?oc=5",
-      "date": "Fri, 18 Dec 2026",
-      "source": "Cyber Magazine"
-    },
-    {
-      "title": "AI will super-charge cybersecurity M&A storm - Breakingviews",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR194bjlGT1FXb0RHY21ndm9NSVhaY2VFQWY3MlZ2dU5RdHBBYUcydXNGbWxIOGR6VTVPdF9UNWd2ZXk5S2RWSFJ4VE85LXhPenMxdUc4cmY1UWZLa0dUdG4tZjZtNmZOOUNwb2IxTWlMWFlTSnk0Ul9ZRVpvQnVaWWxUYnhQaHlvZExmRVNpRWxWay1ZSExOTlpCaGZ4eEJKMUloMGJxSE5JM1RyWlE?oc=5",
-      "date": "Mon, 14 Dec 2026",
-      "source": "Breakingviews"
-    },
-    {
-      "title": "An acquisition is an attack surface you paid for - CyberScoop",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTXhOSE5RMFNqd3RhejcyTktDaWNUTC05WmhSUEVTbGV6TTFOTUNpQWdmSDVmcXZfcXV6UVlMNFJEUjNtX3hkQUd0WnV6QW1ydmIyTHJLQThaRWVSZ3hWUVpBN2hkbFVKeENpQWNnX2t3T3FtakJNZjVVcER6emFkdkNJZ19aNFBMU2laZkhRSVFMRGNoUG9aTmsybw?oc=5",
-      "date": "Wed, 16 Dec 2026",
-      "source": "CyberScoop"
     },
     {
       "title": "Accenture (ACN) Completes Tokyo Cybersecurity Acquisition - Yahoo Finance",
@@ -238,55 +220,73 @@
       "source": "CRN"
     },
     {
+      "title": "Tradewinds Universal (TRWD) Completes AIO Acquisition, Adds Cybersecurity Business - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWVd3WVpHSzEzeW5PRzR0dnJuMDd4VzFONV95eTR1YmgtWXQxYUJReE5pN2Q0dkxIMzNaMkJEMGRIUmExZ3Q2RElFMWVMOFhQY3NySHB5aW5wRktVMWJ1blZZTDVpczc2MVUyZjh3ZTdjZENBNkpGbWlsRFBTNTVpVlJYOV9tcVhyR3FnY0YtUFZRNUZVRTRBMmtaN3Q0SFVGeThzSmFKNE5SS01SZkNJWXlBT18tWjFnVzNBUmNPU1dDczlhV2JKTlhkZGNYaGhrT2Jrd2ZRREQ?oc=5",
+      "date": "Tue, 15 Dec 2026",
+      "source": "TradingView"
+    },
+    {
+      "title": "An acquisition is an attack surface you paid for - CyberScoop",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTXhOSE5RMFNqd3RhejcyTktDaWNUTC05WmhSUEVTbGV6TTFOTUNpQWdmSDVmcXZfcXV6UVlMNFJEUjNtX3hkQUd0WnV6QW1ydmIyTHJLQThaRWVSZ3hWUVpBN2hkbFVKeENpQWNnX2t3T3FtakJNZjVVcER6emFkdkNJZ19aNFBMU2laZkhRSVFMRGNoUG9aTmsybw?oc=5",
+      "date": "Wed, 16 Dec 2026",
+      "source": "CyberScoop"
+    },
+    {
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months - TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS2tlTHNZcnZFY0NWdDJpMGQ1OENSQ20ya1JPVWZYWEZfRTBiNG9sTFNqMmtFd0UwQ25veFBxQlU5eVpPZDBaNEIxMmpMZ1VIQ3kxWGIzWlNqQlQxMHRfdndMMllqRFAyQUIzYUtYMnAzYW1zYlRqbllIMk9VZms4cDB3NkhsWFRWbUpZQm5lWHVKaXlodk9LSXUwMDZVZ3VQMU1OYnlDdlgzRzg?oc=5",
+      "date": "Wed, 16 Dec 2026",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Tradewinds Universal Completes Acquisition of Cybersecurity Firm AIO Solutions - citybiz",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMXFTMUdqdE9tbnR1TmJWdFN0ZGM4N1ZDM0lRX25rMDdDWV9rM3hlaFhiSlpkWjVVR242TlFIYXVkUE41cG1kbVIwc0dDS0JSTHk4MDYxOFVBbWRXOXIzTXRVdFFVWDRnT0pldXhhZmV3aXpGUkFHYjdDVXZOSVJNV1BuRVJuLWxISUR1Z2VLaFhrMTM0ZEtUWmV0WHBOa2FQT3RscWxvOV9FZllIT1JINXVoV1hvSFgz?oc=5",
+      "date": "Fri, 11 Dec 2026",
+      "source": "citybiz"
+    },
+    {
       "title": "Palo Alto Networks buys 3 Israeli startups to bolster its AI cybersecurity platform - The Times of Israel",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR21HWE1GaFZ0a2trOUlta2dNZDdOZnlra2wtak1FS0dPQjh3cUxZSGo0enVURHg2RlVlR3lJVV9qaVlyQmNvNHE2U2ZsblY1dGR5VGxKcnFiQjVvX0I5QjJfZkxoa0NodDFjT19meW9HODJNM01KbUtCcWxONWQ2VUxjMnpHSEhuNEhFQWNvTS0ya2ZMYW1kbFR6Y3lCTjVTOWx4RGVRQjg0N3VJa0plWDhCQ1HSAboBQVVfeXFMTlVYRzQ5SjEteFFyb01PbUZjR1owUEo1WjZweVVRTVN4c29vT1Bzd0JNNFVqNzdwWXVYcUFuTnRrUDYzclRpaDBlOUQ2dGJ6YnpLNm02UW03aC1jNENpV3hnd01kUzd2X3l5MThaY0Z4UXZ3VzVwWDkwYmFsMVRYRXV0RzdlaFliYV84V2JQRkExYjRrajZ3Q2JFaEU1Z1dENFNGbWNQSXo5blFfWmNMbk5vckJUVklzdk1B?oc=5",
       "date": "Thu, 10 Dec 2026",
       "source": "The Times of Israel"
     },
     {
+      "title": "ARG becomes a vendor incubator with Cresting Wave acquisition - Channel Dive",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVPNmhuM2JmSVd1TEVvaTBqc245clpLR3hSQkxrWFBUc1RxMnpUV2FFaTBnZUxxX0p3RFlweDdDMjdMNG1Hekp0THRxWmNjU2d6empZVHdFR0Y5LUtwWGdyYXVDc0Q4Sk1jMThidzc3UkE5SnhRdE9rbDUwV1Nkc0RFLVFoN3lwV19NaGVfQUd2QmVOREZnb3FqMUIydDhGeThaaG9uWm42aDI1?oc=5",
+      "date": "Wed, 16 Dec 2026",
+      "source": "Channel Dive"
+    },
+    {
       "title": "Salesforce in talks to buy AI cybersecurity startup Noma Security for $1.7 bn - Beinsure",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB6ZEg4Uk8tc3RlNDdMWUVoMG05NGMzRjdibXZkWmJ0eVd1ZnU3YzNjdjVJRmdNWnJpbUl5aW1zNmNDa29IUkdnajRhV3JDTHFuTlRacU5reDgzd0I1dHFnZVc3Yi1lUFc3Wm5IYjNpUlgwVmZzUmxGMEV3?oc=5",
       "date": "Thu, 10 Dec 2026",
       "source": "Beinsure"
-    },
-    {
-      "title": "Axiom GRC acquires VeraSafe, accelerating its journey to become an international leader in cybersecurity, data privacy, AI risk and compliance management - BeBeez International",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOeWd0T2hvLTloUzVBMGhzODQybFZRT0xZQU5pbG1Mc1lLLXpFRU1jSU4zNGwzeEE4SzZnMDNsSDB1Z2M3YzU3cVU5VUthbjB1OHRlUUdDbjNYc3YxejBhdzNGS21SUVJ5Y3F2eDVWVDhsUWlIZFhoamp5VW1MY2I1T05lMzFuaUphMWYwUHgxYzM3UTJvby1YckhWcWlzaXA2dVMyeF9CMUpNdGhMb1NpZmxRakF3aEE2TWtHYVBDanRDck9kTDlHcTZpS2tLbXQybU1Hcy0tY3pmYWVBaF9QZGwtWVZwQy1fcHFBdGZqUnFVZk04RWdRcTJjd3BSelVONXJXemJlRmRGdWI4?oc=5",
-      "date": "Wed, 16 Dec 2026",
-      "source": "BeBeez International"
-    },
-    {
-      "title": "Tradewinds Universal (TRWD) Completes AIO Acquisition, Adds Cybersecurity Business - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWVd3WVpHSzEzeW5PRzR0dnJuMDd4VzFONV95eTR1YmgtWXQxYUJReE5pN2Q0dkxIMzNaMkJEMGRIUmExZ3Q2RElFMWVMOFhQY3NySHB5aW5wRktVMWJ1blZZTDVpczc2MVUyZjh3ZTdjZENBNkpGbWlsRFBTNTVpVlJYOV9tcVhyR3FnY0YtUFZRNUZVRTRBMmtaN3Q0SFVGeThzSmFKNE5SS01SZkNJWXlBT18tWjFnVzNBUmNPU1dDczlhV2JKTlhkZGNYaGhrT2Jrd2ZRREQ?oc=5",
-      "date": "Tue, 15 Dec 2026",
-      "source": "TradingView"
     }
   ],
   "partners": {
     "Palo Alto Networks": [
       {
+        "title": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders - Palo Alto Networks",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOXYwV3RRdlVQb2x0RTNGX2RNUFlhNmJzeWdsVVVxa3Y5MmFqYkhBMmh2aG9TX2QzTkFsR0pXUE16V2ZBOG1rOVdST3EyaE1fLUo2MmNkR056bElPOEdGVHFMRWQydjlicThLR1BYVGR1ejJWQnhlRm1HeTcyR25uSkdSZ3FtOUZ0aGM2c0FKMnhiUE1na3c0c21xaTBjYjU2N0p1eXJHVTdJSHIzd2hzV0w3Yy1VeXczdEZtNE5XRXRNUXY2OGlFX1M0SkpPSXB0RW92ZlI2RTJIOVUxZTM0?oc=5",
+        "date": "Wed, 23 Dec 2026",
+        "source": "Palo Alto Networks"
+      },
+      {
+        "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats - TechCrunch",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTmxDYnQ3YV93SzRvNlRZSksyeGJacVRMSWlfTlFNYXNHSEczNW5NNmI2ZUFNMWJGSWU5UXpfUmhMcnBic0tHOXFGR1NHX3U0Wm9lU29RdVVNTWZmeWNxSzZaVlFYOUdtbXR6X0lJdDdhdEtzR3dnNWRKSnY0eEY3ZFhDTjNKOEloLUctenZxbjMwWXh1SkR1T0p5SGNGdXBCajNsbE0zM1JYanZqa2c?oc=5",
+        "date": "Wed, 23 Dec 2026",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Palo Alto Networks to buy offensive AI security startup Terra Security - CyberScoop",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMkRtNEtCT3FnQmxQUEU2WWlHY2JmaVhteXlYMkpZUW0wY0F0cVN4cVZhQmxmVHZwRzlBZjZ5NVdKMUNYWjZpc2NsamZoNktJTENHZ0pDNVlRNnBLMVM1NlBzWmIzTHdhVmUzZ0JxdlVWdEpFMENfbDN3R3RyV2F4Rk9PRlhxOER1elBBa2JTYzBzM2s?oc=5",
+        "date": "Wed, 23 Dec 2026",
+        "source": "CyberScoop"
+      },
+      {
         "title": "Palo Alto Networks to acquire Israeli cyber startup Clutch Security in $500 million deal - CTech",
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fQkRXWUhYSllCakkyRE9IMFhLRzNqcHVtenUyb2pfZmRnWnFGLTF6RDVOYmY1VG5Fd3pLeTRlZDZSSWh5THJRNko1QV9ldWdudGlpMU9YMEVabm43a09JNndVTWRDN0U?oc=5",
         "date": "Thu, 17 Dec 2026",
         "source": "CTech"
-      },
-      {
-        "title": "Behind Palo Alto Networks’ Clutch Acquisition for Shadow AI - Cyber Magazine",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNnVnRFl6dzZPNWFmVUhFV1ZWdnJJM3JldkNCUl95Q3Y1RnE1SHVFRGxCZHJXaFlxR1lucXpZM1RvcE41bGUxTFVCcGx6bnQ0blRJNG4xdl9lNHlSTHBKM2duR1NMbGhJVWtsaXlWN09vd2Jsc2NGNjdEUXlad0Vad0E4YjdCSlU2cTJoVjByc0FOSVk?oc=5",
-        "date": "Fri, 18 Dec 2026",
-        "source": "Cyber Magazine"
-      },
-      {
-        "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks - SecurityWeek",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRmp0UWJ3TXR2R1lyeEV3aW83TUlsOFVzcVkxTmRSUXJLOTNuaTRiMFp5NXFZdnZpWGd2U2tweXF1VFBocmhmWC1WcFFhX1ZnRHJ4X25FUTZKa3lReVRnck5ra0U1NGhIdmNfTFRiMHVRS3BMS3VOemJ5OV9SdWFIMzdqd2FEbjNEdEJWTURoblNIZVZwUW1icGphNkdQYlBLUThiNHVvQTAyRHpT0gGyAUFVX3lxTE5CeS1mbHlDQ1FRVnk4cjlLS0pieEFLdHJLbzQyLUszMk1Bekd1bkFZVzM2T1RGZWw1UjJnT2NnSmRRMDRZZjJQeWFLRkVfb0FuWFhmUXZIWFRsRk9OdjFZSnZlOC1DM2ZDNXRZSFBjNllDcEJqYWRzcXlwTVBIeTZXUkdnUTBuWVZzWmlrZHNidFBKcV8xR2VLeTQtZF9XOXZtbF96T0dEcnllaVZtSXpXYmc?oc=5",
-        "date": "Fri, 18 Dec 2026",
-        "source": "SecurityWeek"
-      },
-      {
-        "title": "Your Clients Are Using AI. Can You See How? - Palo Alto Networks",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbldtR0c2WnV2Y25WUE1UeG51eHBuaXNOaVo0NnFkZkIzMTdMbXJuRzljalc5VzJXS21yZnpSODVSZ2hpZlJaZ2oxbUZ3SGlfTkc0TkltLU9PbEh0U0pUVUVfUjZERU90UTc1UmxZSjk1aWVLd2JSOFZpYnk1M2lDOUtWdWZhQzBTck90LUxn?oc=5",
-        "date": "Fri, 18 Dec 2026",
-        "source": "Palo Alto Networks"
       }
     ],
     "F5 Networks": [
@@ -317,28 +317,28 @@
     ],
     "Check Point Software": [
       {
-        "title": "Check Point Software Technologies Ltd. (CHKP) stock price, news, quote and history - Yahoo Finance UK",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lTnRXZjFPZ2EzekhsU0xZRE1KeWtid3VoVmFtbDRuZ2tVazN4UGdBTUtfOEtyckRtbWlFOHl5dFJ3eWl3RU1OUXJ1akllWWxLZmc?oc=5",
-        "date": "Tue, 22 Dec 2026",
-        "source": "Yahoo Finance UK"
-      },
-      {
         "title": "21st December– Threat Intelligence Report - Check Point Research",
         "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMTZ0NTBoem56aEkwQmlLNnVvdWFQSmJBRmdleGpad01WOVcxbTlUR08xY1duRXhEVlExcVJSUzNWRUUtOGhsZVljY0NxQk1kOUNtZ0wxOWFBeFFtcWlscU4tc0pURVdJS3NOWjFCVXpZbGR6dllwZjI1bUdoanpOSHZMWVQ?oc=5",
         "date": "Mon, 21 Dec 2026",
         "source": "Check Point Research"
       },
       {
-        "title": "Check Point Software Technologies (NasdaqGS:CHKP) Stock Forecast & Analyst Predictions - Simply Wall St",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOREkySTYzS25tWlVCb1BWb1lVWXRVTmV4QW1nRTRvcWVYaXc0Uk9iQUtBX0Z2NWFnNWJPZTdFWDF4S2tqM3hYZnhGQ3A3NHViVW45NnNNOEY0QWRySDA3b2tlTm5wUWxlMjg4czQ1M0dacG5SMmFhOU93RjhJa0Q3SS1aMkpCYS1pVmNmaFRhbXBqOFBObHhQZg?oc=5",
+        "title": "Check Point warns of AI & quantum cyber risks in 2027 - SecurityBrief Australia",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRmNUd3dDYmR6NmNORWpLYlhVUmtValZ0cFViYUlUU3Q1R0xJTHlmVTBIM2NXdlR4ZmJmcXlKMlc2SFNYUF9EdEdYZGNNdC1rNTUtMWRSTk4tM2pWcl9TOFJjdUtRTzE3dFNOaUdkVEJjaksxelNOR3RUSHN2U19vX2RGUkszdVUwMTZsQ0s0UQ?oc=5",
         "date": "Fri, 18 Dec 2026",
-        "source": "Simply Wall St"
+        "source": "SecurityBrief Australia"
       },
       {
-        "title": "Why Check Point Software Stock Just Got a New Street-High Price Target - Webull",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tYkd2ZXJUQkZYYjBVc1ZLSzBydElobXdmd19vVTZHNHFWc1lmSi16bnhVX0F1VmMxRUsweDdpLWMtMzR6NW5xaks2UkFDUWVuNE0xdXY5akg?oc=5",
-        "date": "Wed, 16 Dec 2026",
-        "source": "Webull"
+        "title": "3 Cybersecurity Stocks Investors May Be Searching After The Binance Hack - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY3ZEOTRJSkhjS1JZUjBuM0JuMFdsRC1oMGpUT0pxWkVJTHIycW5mbkkzZjYzV0xHUmhnbHd0ZklTUHREaWN4bTRBMEJLb29yQkxOX3ltSE8xVDlLQ0RCQkwzdmEwUUF4eFRwMl9zTzZFYXZhbnJ4Uk1IOTBmWEZRdnNOZDcxMEM0Y05GblR0TFUtNnhtWlhPM1lmYTRWUDFsRUE?oc=5",
+        "date": "Fri, 18 Dec 2026",
+        "source": "Yahoo Finance"
+      },
+      {
+        "title": "How Investors May Respond To Check Point Software Technologies (CHKP) Board Appointment - Simply Wall St",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOXl6UEM5STZfaUJweGV5NlE1ejRxc2x1NG1ZbkdLeE83eXBlMzZWb3N3dnlSSjdVWUhRMnJnNjd1VzJLdTZSdUl4dG1Rb2JVc0hIVllHTUh3Ny1UY1Qybk9WWi1KNERDNFUzemZndDFDaF9QbUQwNER6OVZieXhlSkdvbnZ0WklfemhyRXhJUGR1T083OGVtOURvanRSTXU4b215T2lOcWZnNFFna24wQm90WEZRc2tYSFl6MzFYbkh4d2pNelVLeHAtWURwTENHNkRsZm12LXBlOG9UNUpoYUxrcDBkQTDSAewBQVVfeXFMT2YwdkdRQVd3Q3NHRWZqdEQweEY0T1ZnXzBsWFNQU3hfb0RuNWNXTUk0SWdQRnRTUHBXeXJYQVFpRF8wSTdQa2dIQVkzUjVRWm1vVUF5alVRaDFZc2VYeHN6NkxlYXlOMndHZnZ2eU14RXMtZmVsUTZkaDZ2dVdoX2hMd2gyY1hJdXFqRFd0RXBSdS13enM4akdLQTRQeWpyb2tlWGg1M01vX3hScmkxeDFRQWpZT1pZRjkwX2swdm1fcnY5THBzdHhVWWdELXNlYVNCcDY1ZDZfNjNQZkVZd3IzQ1hwcFk3cDQ2OEg?oc=5",
+        "date": "Fri, 18 Dec 2026",
+        "source": "Simply Wall St"
       }
     ],
     "Fortinet": [
@@ -355,16 +355,16 @@
         "source": "24/7 Wall St."
       },
       {
-        "title": "Fortinet addresses critical authentication bypass vulnerability - MSSP Alert",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQenIyOTAyZm5ZSVFSaHBWWEZSLWlZb0ZsRkQ3ZVM0a1IwZWc4akl3aU1YRDBlQjlQWDVLUk5TcUFGQkFVMjNWQXkxZ3FEcWM4VU9WUGVkTnJlTGlDWmtJa0c2UUVtX0szWnFMZnZQcG1teWtBbGhPOG5ua0lmVFQxMV9GVThMMUpvMEVZNGRZcDk0cnlNbGVYRlg3cw?oc=5",
-        "date": "Wed, 16 Dec 2026",
-        "source": "MSSP Alert"
+        "title": "Fortinet FortiGate FG 30G 2026 Management Security Intrusion Prevention - ServeTheHome",
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZnp5NWIxQ0d5bGVxMkNhMW9lQ1N5eFphQzZXYlU0U2ZSdnJqUUFwNmduZFA0SnVrSDFKZS1pTjViSnFVQ2JkektkNjc5eW45OTNCbjJzQjZlMjJxTnBzeG4xWUN4czBmNHVtYmNNVWotQm5qRmZteUg4ZmhmcFE2Q2FoSnNfbUlVUUtjSk83a1lIVURpR0l3VTFGeUFPd0o3VzBVOVltTFJyclo2Q1l6YVV4c0xvMl80UTRzTTdEV0RVb0h3SmxEVklqU3pIY2drbTZqc25QZnVLSDB6M3BFMVVlVUc1WDh2eWJ3MQ?oc=5",
+        "date": "Wed, 23 Dec 2026",
+        "source": "ServeTheHome"
       },
       {
-        "title": "Critical Fortinet authentication bypass flaw under attack - The Register",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRHJhM1hfWFcxUHVVUjdJNU0tSVJnRHVyYjAzaW02eEkwU3VTRTRkSWVHb3ZyWEUwa1JwNXd4dHVTZGpjZlpqLWtfOW1vc3RfZUNZLWk3SVhLVkhGVWFnRWNqQ1JpUnd6ZFBpZGJLS2xrTUducmtQb0k0aThoRWNqRV9FOElXRzFOM0NvNTJHYkV4NGtndlB4N1RMTURTc09zYkNyQlNrczZKTlpDQmJhWWJYQQ?oc=5",
-        "date": "Wed, 16 Dec 2026",
-        "source": "The Register"
+        "title": "Fortinet Launches FortiAgent to Unify Network and Security Operations - citybiz",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRndraHlnNFp1N3RKNElVbHBjYllwRWdVRHg5amtUcHBpNW5DV0Y1Z2dNQmhFZzhPcm5tSXMyTnFXQ29HNkFDVWt4clZXWmdTQXBTMkI1RWdndXBZQWhBM1ZIdnFULXBEeHlCcUNSR2NCZlFCYk5CNkl3RElrMWpJc3Fhal9ndTAydW9IcTJSbXdpcmlUSlhCTzJiQkRnQVVpMURYQk5DVXl5YWc1?oc=5",
+        "date": "Thu, 17 Dec 2026",
+        "source": "citybiz"
       }
     ],
     "Arista Networks": [
@@ -375,16 +375,16 @@
         "source": "CNBC"
       },
       {
-        "title": "Arista Networks vs. Monday.com: Which Tech Stock Is a Better Buy for 2027? - Nasdaq",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTVNicERIN2lGYzBEV3NrMEdpQURHcExfbGdMT1lsRmJoZnBmZzJRcjFUT2tGWEhhWlVSZDh2bFlyNHVJTDVxR3J2SzZ5aWJLcFFLUE9kSTVzcXVIVjZ1MXlSQ2ZqNFBMMGUteFdLZERIVUdnVkcwajRzMFE2M1VVX2FVSFRVa1lnOXNFcXJVOEJMNF9TTDViSg?oc=5",
-        "date": "Wed, 16 Dec 2026",
-        "source": "Nasdaq"
+        "title": "Jim Cramer’s Cheaper Way to Play the Cybersecurity Boom: Cisco and Arista Stock - 24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVDN6V2lCdkwxSXR0WlF0ZjJxMlBkQktyMy1CdmstRW9nRVZNcW1ua0tieDNDd0lXaUU4Y1dSaWJlZHg0OEZVQnFmcjV5aTRpcElEX1JnTjRuTnExczlfWlhSTTdSaERsczN1NlZWelpvcmZiSWN5Rm15NGlaSUFZcVVLbjNoUHBOQ0lKVzExZUlYdkdEVGZaV1NJVnJROEZrUFZhRlNsZTBZNnU5cm1fUkdZZVdxU05zYXdOc1J3?oc=5",
+        "date": "Tue, 22 Dec 2026",
+        "source": "24/7 Wall St."
       },
       {
-        "title": "Arista Networks Stock and 2 AI Infrastructure Picks for US Data Center Demand - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdGhKREUtX204NERDZlhrM25HMXUxSzZjWGNXVlZkZWVhMzdHWHVwU0R6OWdWOVZYRzlFbGQtLWRjU095ak5YUDI2eFl2ek5vdkVUS3pkX1g4SUJDVkVrS1BSY3l2S0lEV0M4WFVMWG42OFJuWWIxQURLV3E1dFJNQW1LSF9ucTRVVnRCN01lN2k2X2hW?oc=5",
-        "date": "Sat, 19 Dec 2026",
-        "source": "Yahoo Finance"
+        "title": "Cramer: Cisco, Arista Offer Networking + Cyber - Briefs Finance",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbEdVZDlxUkRGdWZCSGYydnBBTExmbkRxWnQ1OTNtdUxpSGUwdGs0XzVWVHFfZENjNTRRbE5xS255eUYwZHkzUVRia1JTTFh5Qy1GWVA5bWd4N085MlFLdkFsNkk3US1VakFtUXltSmlsVUpHQmFqX3JUV2kyOGpjNWRuQTZCUzNBNlBwelpsMGc?oc=5",
+        "date": "Tue, 22 Dec 2026",
+        "source": "Briefs Finance"
       },
       {
         "title": "Arista Networks Stocks Climb 4.5% as AI Networking Names Rebound - TradingView",
@@ -427,15 +427,15 @@
         "source": "VentureBeat"
       },
       {
-        "title": "Investigate AI Threats with Falcon Guardian and CrowdStrike MCP - CrowdStrike",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNDAwQk1LSzdzOFdoYVlmWDNTMFlvd01sZ1o2dmZrY0MxMlRyMkxvYVlJdFR6bXo4U09henFhZUFEVVM5VDBIUEZhWW9BV0x6bll4bkg2cmlSTmJzc1VTZ3ZBZmJpWEI2cE41VEVvckpadUNORHlZY3ZtVUUxWnNjNkdjZGhPcDJxalFybHNVWm0zQm9iWTlCdGxn?oc=5",
-        "date": "Tue, 22 Dec 2026",
+        "title": "Falcon Guardian: CrowdStrike Agent Graph | Video | Tech Hub - CrowdStrike",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbDM0S0VqRFdvcDl6R19hR2lnQmVzTFIwRHdSY3ppeEZIRThoR0RZVEVLQW1iZEhRQUVXcGFlT2JXVm5LSmxnMFhqa3VQWFlxRmstaFhqTzUwbVRncDBsbHlBYnZUd0RRaldVQjdCb1p5TUotTS1xT09qdUphaFFrNzJoaVBfczVwV3RGNTJXQWNDUmZvVldLTUdBMTlnZ09XRFBBeWVNX1lmZVZncnoySGtRNTU1SUs2SGpQXzE2OThMeHpqanRVTHhOa0wzN0JJeFFGaUREVXF1amFJSWg4N1hBaw?oc=5",
+        "date": "Wed, 23 Dec 2026",
         "source": "CrowdStrike"
       },
       {
-        "title": "CrowdStrike: OpenAI's Weekend Security Incident Creates Opportunity Now - Buy (CRWD) - Seeking Alpha",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYWc3b1ZCdE5PYl9SbEY0RWhqYmlUSU5jNU9hcTNVaFRKUVlJNnBsZFczN1ZDTWVPRXZxckJCa1hzNDJXWGlWYlFydUJodlBnQUFXZ2xzUzZvRGpjcFEwY2dNR0ZIRlNUQU5TcHE2dEgwUXBGYXF6NGVydjAxYmJuUER3SS1ReWRqWWpkVXUwMUZUNWFOZ1BqWnM3Y0JmTVljNEF6dkp5Z2xuR21jU0QwLWJzSGg?oc=5",
-        "date": "Mon, 21 Dec 2026",
+        "title": "Palo Alto, CrowdStrike, Rubrik rank as Wedbush's top security picks for 2027 - Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZDZ0RjlvTVFkTDFhcE5wQ3hCMndmcUVFc1RyR0RvR1FmQnlRQjliVlpCMUt3YmZWWi1VR3hBcHdzeGhkaV8tZmdzU0dHYnBOUzl6elRlOEZqeC1xVnlLLTRpYVo4a1lUTThMUkgyaEQ5RE9aRnVBNzN6WmRKdlBNSVRqUXNXM1NfTGtJNWhYcmdRV043alZPNnVDU2JYUGY1dGtjbkNTMkhHUnpqSjVjbg?oc=5",
+        "date": "Fri, 18 Dec 2026",
         "source": "Seeking Alpha"
       },
       {
@@ -446,6 +446,12 @@
       }
     ],
     "SentinelOne": [
+      {
+        "title": "Fastly vs. SentinelOne: Which Cloud Tech Stock Is a Better Buy for 2027? - The Motley Fool",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWEM1SUpNRDhtdmN4M2l4T1FjcUpDV0tiTTI0dHA3SEJId3dqZ21hWHQxVTVQZmp4QzNvTnR1cW9acV82Uzg5SFZjbGNmaUpDLVVUMmEzcVRDb2c3aHQ1cTg4X0FfZThXVGl1cGFzTmp1QTdUd2lGLVdlSElzTFFwS1UwN0lXdDN1U2ZUS29vandHS2V5Y25NNzJxTkprZzlCZThTUFdKMnNoME5nTVp6dGxxWUstVTVJc3RVMUVpUQ?oc=5",
+        "date": "Wed, 23 Dec 2026",
+        "source": "The Motley Fool"
+      },
       {
         "title": "Detecting NemesIIS Flaw: How SentinelOne Protects Against Unauthenticated Requests Running Code on IIS Servers - SentinelOne",
         "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVG9BblJDUDBiTHlfVFBidVVXeG1nWnFyUzlmOVlhamFySkRHMGppRndGWXBFdTB1ZTNpcUZYMjJkTHA2eHlNeVUtWVdZVlVXdkRhdXlhbkYxYnJSY2JuVWY4OUNpRkhhTGhhY3hKd01vYjlobGdKSURuMUg4dHdrUk9YMkFYNkxfVHQtdDdNZ1cwSHpGNkY5YXVJZnRVSnQ5RW1yNlFQWTROdUthTjZuNVdnTy1xbmpFczNBSG9wM1g4X051a05vZW01YVJySTBmUDB5amV4VzY1WEU?oc=5",
@@ -459,12 +465,6 @@
         "source": "Barron's"
       },
       {
-        "title": "Datadog vs. SentinelOne: Which Tech Stock Is a Better Buy for 2027? - Nasdaq",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUmFEd3c3X0NXR19aZDZoenJvbVBFc0QySUo2dTBZMTdPOXhKZG9ITXZpVnY4cGp0T0owbllEZnJObG1nQVBGNmpkT0NwMWZ1SmpJWGh6MzJudlFndXhiUEh5NkNMUm9mdm1oOXAxdHFFc3ZoenpvMEJIMm45WS1Lc3RaWFZMY2lWTlRiWXE1SWU?oc=5",
-        "date": "Wed, 16 Dec 2026",
-        "source": "Nasdaq"
-      },
-      {
         "title": "SentinelOne Takeover Talk: No Bid, No Security Event - OrcaRouter",
         "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3JRdUQwV1hld2pyVUI3eldpdkZSUWM0RWdTbWtOaTc1RHJuSGhUbkQwcEJHQzZzM2pzSVRlamhmWm43X3RveXVzYXJDY2tMZEpjSTU3OElzQzBwR2NDOWwxZ2RIUTNwQnBDUFNDcmVtZmhDRGVzRlR3SEhWTl9Zb2lBOFVkTGJlbjFyOC1KLUNzVmFha0JIcGVGVHhuYVUyWnEw?oc=5",
         "date": "Mon, 21 Dec 2026",
@@ -473,10 +473,10 @@
     ],
     "Zscaler": [
       {
-        "title": "Zscaler AI security in 2026: AI Guard, shadow AI and pricing - OrcaRouter",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41a2xuZ0g5ajRBWU9xMUF3SGZYa25kUlVDekk3TnpJdEQza1BWZ1JHZVVQRmVkRy1sTEdSbU9hXzZ0N0VYdmszSUZGMHdXSVc2ZWJOVGljWjRsNlQ5UWtz?oc=5",
+        "title": "Is Zscaler (ZS) Fairly Valued As Its New AI Security Push Scales? - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQX1d5LV9KZWRyOUVkbldFZGdJRkF4YVdXUlVDSVJnUXdMYnZwWjF1bzZWOWJvUHFHU1dfRG5jd0JwbVl1OUFVRUthSURJaWNKSi1vbEdqWDlCcFpUX3M1djhSU1BBOWpZN2hmUzVCaHAxY0NmUjVrMXl2d2NJSjdTVUJRSGxOcEt2UkQ3d2JMaGpoVlB6cDhR?oc=5",
         "date": "Thu, 17 Dec 2026",
-        "source": "OrcaRouter"
+        "source": "Yahoo Finance"
       },
       {
         "title": "Zero Trust — The Compliance Cure Healthcare Has Been Waiting For - Zscaler",
@@ -485,16 +485,16 @@
         "source": "Zscaler"
       },
       {
-        "title": "What Zscaler (ZS)'s AI Security Launch Means For Shareholders - Webull",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0TGZqTXRvTG9tZXlpRFgzam55Q3RyblhVSVlKRjltUElZSkFyMTRfaFNPWGU5V0lZMk02UGhXX3YwWThULWJSWU9pc1c0aFIxdHFnMmtpcjA?oc=5",
-        "date": "Fri, 18 Dec 2026",
-        "source": "Webull"
-      },
-      {
         "title": "Zscaler Introduces New AI Security Innovations to Protect the Agentic Enterprise - Cybersecurity Insiders",
         "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZXVtdTkySjgxMkdJUlFHQWJYckoyX3ZyNndxZ2k5b0JVZU56VWtjSE1aU3dMdXlYRUhkLVd4ZlduMDZSZ0xseXFqdGU2WGpnREgxSTZJQTkzQ0FhcjI5NXAxMmRkaEt6NzJkU2p3djBKSHFQX2ZZanE3SG41Vm9pX0lFcURZcU9oSDFva0h6N2VHWXg0TElPdTZfbVZPeGJuS3NHbGlPSExJYU0tekhySWlPZWhhaGFLRlV3VA?oc=5",
         "date": "Fri, 18 Dec 2026",
         "source": "Cybersecurity Insiders"
+      },
+      {
+        "title": "Zscaler picks up 9% as cybersecurity peers gain more than 7% (ZS) - Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSXd4TTBrOWhmWWoxZUJ2TVRSUXQta0NlLWUzTWY3WDdRUllkd09FUTJ4NDZrVUNxcF9VX1RIai1tNWVYQkoxYkpodmxiQ2R5aWpmZTFlSmgyMHpydWhfZUlhektqeExDU285S2ZYZEduVTFVTTQzcDctdnRKcG9ZekxDejdSMW9yZFB4NVNHeDM4VWZvSC1zaGltUU9OYVRMZ2VHdkxPT3dSSi00X2U4cDdB?oc=5",
+        "date": "Fri, 18 Dec 2026",
+        "source": "Seeking Alpha"
       }
     ],
     "Cloudflare": [
@@ -517,10 +517,10 @@
         "source": "MSSP Alert"
       },
       {
-        "title": "Cloudflare and Nebius partner to simplify and secure enterprise AI deployments - Intelligent CISO",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWFFEQjJyU2p0NDRDdmp3WmUxeXMwVWd6YjZPWVJWc0lzYUFQa1lYUmUwOHRUS1BmdmtkZ1VQY2hCa0U4cVlGejYyal82QVlIQmwxTEtyUEtwX3RnWHZLSGRvdHdERDJCR0ZnbjZ2bzNCSXZmelhvaDVCc3VnLUlmM1VuQnBYZDVISTVNLU03MFFkN0M3T2pSaURmX3VjX3Etd3BEdjBtZTJJcmtMZlpQUFdDaHkwMURuUHVUamFEYw?oc=5",
-        "date": "Fri, 18 Dec 2026",
-        "source": "Intelligent CISO"
+        "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off - TechCrunch",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOW5QbE11al9jREFwRjVPaDN0eldlWDEzT2tMbm91UWNrNHYwVGVJVUh2SGdkSDhuSjZpWEJuNUwwUmp2VVBITk9la3dsVXRxV1NsTS1KdGxvajlFSWVEQ2l4U05wSlljdjQ5Z3AxLVlObVd2dGRxYmxhYTJ5N3FwN2pkaS1kdm8tM1BrUTNkTndWc2EwQWtsa0pnM1k0dVN6YkF6ZHZFWDlyTEpsTWdwOUZEX1dCRkM0Uk5nZFQxTF9xdWR6WG04RQ?oc=5",
+        "date": "Wed, 23 Dec 2026",
+        "source": "TechCrunch"
       }
     ]
   }
